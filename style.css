@@ -94,6 +94,12 @@ h1 {
 
 }
 
+.jolly-button:hover {
+    background: red;
+    color: white;
+    cursor: pointer;
+}
+
 .jolly span:nth-child(1) { color: var(--red); }
 .jolly span:nth-child(2) { color: var(--green); }
 .jolly span:nth-child(3) { color: var(--red); }
