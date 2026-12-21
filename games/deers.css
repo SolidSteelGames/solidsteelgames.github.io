@@ -1,4 +1,3 @@
-
 :root {
     --bg: #502c0a;
     --bg2: #000000;
@@ -62,7 +61,7 @@ body {
 }
 
 main {
-    max-width: 1100px;
+    max-width: 860px;
     margin: 0 auto;
     padding: 24px;
 }
@@ -88,6 +87,24 @@ main {
     text-decoration: none;
 
     border: 2px solid #8f3c0a;
+}
+
+:focus-visible {
+    outline: 2px solid var(--headers);
+    outline-offset: 3px;
+}
+
+.dl p {
+    margin: 16px 0 0;
+}
+
+.dl .back {
+    font-size: 16px;
+}
+
+.dl .back a {
+    display: inline-block;
+    padding: 10px 0;
 }
 
 .btn:hover {
@@ -120,7 +137,7 @@ main {
 
 .cols {
     display: grid;
-    grid-template-columns: minmax(0, 1.6fr) minmax(250px, 0.9fr);
+    grid-template-columns: minmax(0, 1fr);
     gap: 32px;
 
     padding: 28px;
